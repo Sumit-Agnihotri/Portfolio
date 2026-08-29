@@ -104,9 +104,7 @@ Place your photo in the same folder as `index.html`.
 
 ## 📬 Contact
 
-**Sumit Agnihotri**  
-📧 sagnihotri9710@gmail.com  
-📞 +91-7388575006  
+**Sumit Agnihotri**
 🐙 [github.com/Sumit-Agnihotri](https://github.com/Sumit-Agnihotri)  
 💼 [linkedin.com/in/sumit-agnihotri](https://linkedin.com/in/sumit-agnihotri)
 
