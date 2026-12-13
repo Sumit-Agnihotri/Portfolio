@@ -1,6 +1,6 @@
 # Sumit Agnihotri — Portfolio
 
-> Data Analyst & AI Engineer in Progress  
+> Data Analyst  
 > Ranked **#1 in Programming** among Amity University Online learners on GeeksforGeeks
 
 🔗 Live site: _(add your GitHub Pages URL here after deployment)_
@@ -29,7 +29,7 @@ portfolio/
 3. Set to **Public**, click **Create repository**
 
 ### Step 2 — Upload Files
-**Option A — GitHub Web UI (easiest):**
+**Option A — GitHub Web UI:**
 1. Open your new repo
 2. Click **Add file → Upload files**
 3. Drag and drop all 4 files: `index.html`, `style.css`, `main.js`, `Sumit_Agnihotri_Resume.pdf`
@@ -53,7 +53,7 @@ git push -u origin main
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Details |
 |---|---|
@@ -69,12 +69,12 @@ git push -u origin main
 | **Active Nav** | Highlights current section in navigation |
 | **Mobile Menu** | Smooth hamburger menu with keyboard support |
 | **Parallax Orbs** | Background orbs shift on scroll |
-| **Accessible** | Skip link, ARIA labels, keyboard nav, reduced-motion |
+| **Accessible** | Skip link, ARIA labels, keyboard nav, reduced motion |
 | **Responsive** | Mobile-first, works on all screen sizes |
 
 ---
 
-## 🎨 Customization
+## Customization
 
 ### Change color palette
 Edit CSS variables at the top of `style.css`:
@@ -102,7 +102,7 @@ Place your photo in the same folder as `index.html`.
 
 ---
 
-## 📬 Contact
+## Contact
 
 **Sumit Agnihotri**
 🐙 [github.com/Sumit-Agnihotri](https://github.com/Sumit-Agnihotri)  
@@ -110,4 +110,4 @@ Place your photo in the same folder as `index.html`.
 
 ---
 
-*© 2026 Sumit Agnihotri. Built with purpose.*
+*© 2026 Sumit Agnihotri.*
